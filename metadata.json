@@ -1,0 +1,6 @@
+{
+  "name": "Baby AI",
+  "description": "Futuristic Iron Man Jarvis-inspired personal AI voice assistant for Android with English, Hindi, and Sambalpuri support, calling, SMS, device control, and Google Search.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
